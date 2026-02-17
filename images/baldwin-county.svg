@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="100" viewBox="0 0 160 100">
+  <rect width="160" height="100" rx="8" fill="#3D8FD1"/>
+  <text x="80" y="35" font-family="Arial" font-size="10" fill="white" text-anchor="middle" font-weight="bold">Milledgeville-</text>
+  <text x="80" y="50" font-family="Arial" font-size="10" fill="white" text-anchor="middle" font-weight="bold">Baldwin County</text>
+  <text x="80" y="68" font-family="Arial" font-size="9" fill="#D4E8F8" text-anchor="middle">Chamber of</text>
+  <text x="80" y="82" font-family="Arial" font-size="9" fill="#D4E8F8" text-anchor="middle">Commerce</text>
+</svg>

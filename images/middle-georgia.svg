@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="300" viewBox="0 0 450 300">
+  <rect width="450" height="300" fill="#E8F0E8"/>
+  <path d="M80,60 L140,40 L200,50 L260,35 L320,55 L370,45 L380,100 L390,160 L370,220 L320,250 L260,260 L200,255 L140,260 L80,240 L60,180 L70,120 Z" fill="#C8DCC8" stroke="#6B8E6B" stroke-width="2"/>
+  <circle cx="200" cy="150" r="8" fill="#1B3A5C"/>
+  <text x="215" y="145" font-family="Arial" font-size="11" fill="#1B3A5C" font-weight="bold">Milledgeville</text>
+  <circle cx="280" cy="130" r="6" fill="#2A6496"/>
+  <text x="295" y="128" font-family="Arial" font-size="10" fill="#2A6496">Sandersville</text>
+  <circle cx="150" cy="180" r="6" fill="#2A6496"/>
+  <text x="100" y="198" font-family="Arial" font-size="10" fill="#2A6496">Dublin</text>
+  <text x="225" y="285" font-family="Arial" font-size="13" fill="#1B3A5C" text-anchor="middle" font-weight="bold">Middle Georgia Service Area</text>
+</svg>

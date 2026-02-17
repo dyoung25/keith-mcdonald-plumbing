@@ -1,0 +1,305 @@
+/* ==========================================================
+   Keith McDonald Plumbing - Instructor Reference
+   Color Scheme:
+     Dark Blue:    #1B3A5C  (header, footer, nav)
+     Medium Blue:  #2A6496  (nav hover, accents)
+     Light Blue:   #3D8FD1  (links, highlights)
+     Light Gray:   #F5F5F5  (background)
+     White:        #FFFFFF  (main content)
+     Orange:       #E8842C  (NEW badge, active accents)
+   ========================================================== */
+
+/* --- Reset & Base --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #F5F5F5;
+}
+
+.wrapper {
+    width: 960px;
+    margin: 20px auto;
+    background-color: #FFFFFF;
+    border: 1px solid #DDD;
+}
+
+.clear {
+    clear: both;
+}
+
+/* --- Header --- */
+header {
+    background-color: #1B3A5C;
+    color: #FFFFFF;
+    padding: 20px 25px;
+    overflow: hidden;
+}
+
+.header-left {
+    float: left;
+    width: 60%;
+}
+
+.header-right {
+    float: right;
+    width: 38%;
+    text-align: right;
+    padding-top: 5px;
+}
+
+header h1 {
+    font-size: 2em;
+    margin-bottom: 5px;
+}
+
+.tagline {
+    font-size: 1em;
+    color: #B0C9E0;
+}
+
+.header-right .phone {
+    font-size: 0.95em;
+    margin-bottom: 3px;
+}
+
+.header-right a {
+    color: #B0C9E0;
+    text-decoration: none;
+}
+
+.header-right a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+/* --- Navigation (Left Sidebar) --- */
+nav {
+    float: left;
+    width: 200px;
+    background-color: #2A6496;
+    min-height: 500px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li a {
+    display: block;
+    padding: 14px 20px;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+    border-bottom: 1px solid #1B3A5C;
+    transition: background-color 0.2s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #1B3A5C;
+    border-left: 4px solid #E8842C;
+}
+
+/* --- Main Content --- */
+main {
+    float: right;
+    width: 756px;
+    padding: 25px 30px;
+}
+
+main h2 {
+    color: #1B3A5C;
+    font-size: 1.5em;
+    border-bottom: 2px solid #E0E0E0;
+    padding-bottom: 6px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+main h2:first-child {
+    margin-top: 0;
+}
+
+main p {
+    margin-bottom: 12px;
+}
+
+main a {
+    color: #3D8FD1;
+}
+
+main a:hover {
+    text-decoration: underline;
+}
+
+/* --- Images & Figures --- */
+figure {
+    margin: 10px 0 15px 0;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #DDD;
+}
+
+figcaption {
+    font-size: 0.85em;
+    color: #777;
+    font-style: italic;
+    margin-top: 4px;
+}
+
+.float-right {
+    float: right;
+    margin: 0 0 15px 20px;
+    max-width: 300px;
+}
+
+/* --- Services List --- */
+.services-list {
+    margin: 10px 0 15px 25px;
+}
+
+.services-list li {
+    margin-bottom: 6px;
+    padding: 3px 0;
+}
+
+.new-badge {
+    display: inline-block;
+    background-color: #E8842C;
+    color: #FFFFFF;
+    font-size: 0.75em;
+    font-weight: bold;
+    padding: 2px 8px;
+    border-radius: 10px;
+    margin-right: 4px;
+    vertical-align: middle;
+}
+
+/* --- Chamber Logos --- */
+.memberships {
+    text-align: center;
+}
+
+.chamber-logos {
+    display: inline-block;
+}
+
+.chamber-logos a {
+    display: inline-block;
+    margin: 5px 15px;
+}
+
+.chamber-logos img {
+    height: 80px;
+    width: auto;
+    vertical-align: middle;
+    opacity: 0.85;
+    transition: opacity 0.2s;
+}
+
+.chamber-logos img:hover {
+    opacity: 1;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #1B3A5C;
+    color: #FFFFFF;
+    padding: 0;
+}
+
+.footer-columns {
+    display: table;
+    width: 100%;
+    padding: 25px 20px 15px 20px;
+}
+
+.footer-col {
+    display: table-cell;
+    width: 33.33%;
+    padding: 0 15px;
+    vertical-align: top;
+}
+
+footer h3 {
+    font-size: 1em;
+    color: #E8842C;
+    border-bottom: 1px solid #2A6496;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 0.9em;
+    margin-bottom: 8px;
+    color: #C8D9EA;
+}
+
+footer a {
+    color: #B0C9E0;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+/* --- Social Links --- */
+.social-links {
+    margin-top: 10px;
+}
+
+.social-links a {
+    display: inline-block;
+    width: 36px;
+    height: 36px;
+    line-height: 36px;
+    text-align: center;
+    border-radius: 50%;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 0.8em;
+    margin-right: 6px;
+    text-decoration: none;
+    transition: opacity 0.2s;
+}
+
+.social-links a[aria-label="Facebook"] {
+    background-color: #3B5998;
+}
+
+.social-links a[aria-label="Twitter"] {
+    background-color: #1DA1F2;
+}
+
+.social-links a[aria-label="Instagram"] {
+    background-color: #C13584;
+}
+
+.social-links a:hover {
+    opacity: 0.8;
+}
+
+/* --- Footer Bottom --- */
+.footer-bottom {
+    background-color: #122840;
+    text-align: center;
+    padding: 12px;
+}
+
+.footer-bottom p {
+    color: #8AA5C2;
+    font-size: 0.85em;
+    margin: 0;
+}
